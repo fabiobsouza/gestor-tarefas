@@ -33,6 +33,18 @@ public class GestorTarefas {
         }
     }
 
+    public int contarPendentes() {
+        int quantidade = 0;
+
+        for (Tarefa tarefa : tarefas) {
+            if (tarefa.estaPendente()) {
+                quantidade++;
+            }
+        }
+
+        return quantidade;
+    }
+
     public void exibirTarefasDoResponsavel(String nomeResponsavel) {
         for (Tarefa tarefa : tarefas) {
             if (tarefa.obterNomeResponsavel().equals(nomeResponsavel)) {

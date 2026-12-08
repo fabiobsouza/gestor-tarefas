@@ -1,0 +1,20 @@
+Tarefa
+- código
+- título
+- descrição
+- estimativa de horas
+- horas realizadas
+- em andamento
+- concluída
+- data-limite
+- custo estimado
+- responsável
+
+Responsavel
+- matrícula
+- nome
+- ativo
+
+AplicacaoGestorTarefas
+- iniciar o programa
+- criar os objetos iniciais

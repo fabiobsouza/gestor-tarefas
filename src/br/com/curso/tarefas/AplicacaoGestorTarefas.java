@@ -55,6 +55,9 @@ public class AplicacaoGestorTarefas {
 
         System.out.println("Quantidade de tarefas: " + gestor.obterQuantidade());
 
+        System.out.println(
+                "Tarefas pendentes: " + gestor.contarPendentes()
+        );
         gestor.iniciarTarefasPendentes();
 
         System.out.println();
